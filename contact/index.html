@@ -13,6 +13,26 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=sticky-navigation-20261113">
   <link rel="stylesheet" href="contact.css?v=contact-form-cleanup-20261118">
+  <style>
+    .contact-team {
+      padding: clamp(24px, 4vw, 52px) clamp(20px, 5vw, 48px);
+      text-align: center;
+      background: #FCF4ED;
+    }
+    .contact-team h2 {
+      margin: 0 0 12px;
+      color: #841646;
+      font: 500 clamp(1.65rem, 3vw, 2.35rem)/1.15 "Playfair Display", Georgia, serif;
+    }
+    .contact-team p {
+      max-width: 46ch;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    .contact-team p + p { margin-top: 10px; }
+    html:not([lang="en"]) .contact-team [lang="en"],
+    html[lang="en"] .contact-team [lang="es"] { display: none; }
+  </style>
 </head>
 <body class="home-page contact-page">
   <header class="site-header" id="top">
@@ -95,6 +115,18 @@
       <figure class="contact-hero__visual">
         <img src="../assets/images/guillaumecora.png" alt="Imagen ilustrativa del carrito SOLÉA en un entorno mediterráneo; no representa un evento real." data-i18n-alt="altCart" width="1021" height="1024" fetchpriority="high">
       </figure>
+    </section>
+
+    <section class="contact-team" aria-labelledby="contact-team-title">
+      <h2 id="contact-team-title"><span lang="es">¿Quiénes somos?</span><span lang="en">About us</span></h2>
+      <div lang="es">
+        <p>Somos Cora y Guillermo.</p>
+        <p>Somos los dos que estamos detrás de SOLÉA. Desde Tarifa, llevamos nuestro carrito a celebraciones y preparamos helados de fruta al momento, delante de vuestros invitados.</p>
+      </div>
+      <div lang="en">
+        <p>We’re Cora and Guillermo.</p>
+        <p>We’re the two behind SOLÉA. Based in Tarifa, we bring our cart to celebrations and make fruit ice cream to order, right in front of your guests.</p>
+      </div>
     </section>
 
     <section id="contact-form-section" class="contact-form-section" aria-labelledby="form-title">
